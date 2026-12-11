@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar -->
+  <nav class="navbar">
+    <span class="logo">🍃 Recipe Finder</span>
+  </nav>
+
+  <!-- Welcome section -->
+  <header class="welcome">
+    <h1>What are we cooking today?</h1>
+    <p>Search simple recipes by name, pick a meal type, and save the ones you love.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Search bar -->
+    <input type="text" id="searchInput" class="search-bar" placeholder="Search recipes by name...">
+
+    <!-- Category filter buttons -->
+    <div class="filters">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Breakfast">Breakfast</button>
+      <button class="filter-btn" data-category="Lunch">Lunch</button>
+      <button class="filter-btn" data-category="Dinner">Dinner</button>
+      <button class="filter-btn" data-category="Snacks">Snacks</button>
+      <button class="filter-btn" data-category="Favourites">♥ Favourites</button>
+    </div>
+
+    <!-- Recipe cards are added here by JavaScript -->
+    <section id="recipeGrid" class="recipe-grid"></section>
+
+    <!-- Shown when nothing matches -->
+    <p id="emptyMessage" class="empty-message" hidden>No recipes found. Try another search or category.</p>
+
+  </main>
+
+  <!-- Recipe details (modal). Hidden until a card is clicked -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box">
+      <button id="closeModal" class="close-btn" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Recipe Finder · A beginner HTML, CSS and JavaScript project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
